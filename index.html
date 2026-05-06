@@ -15,14 +15,14 @@
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
 
     <!-- SEO / Social -->
-    <link rel="canonical" href="https://your-domain.com/">
+    <link rel="canonical" href="https://lohanndoualla.com/">
     <meta property="og:title" content="Lohann Doualla — Full-stack Developer">
     <meta property="og:description" content="I build mobile & web apps with thoughtful UX and AI-powered features — see projects, certificates, and contact info.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://your-domain.com/">
-    <meta property="og:image" content="https://your-domain.com/ME1.PNG">
+    <meta property="og:url" content="https://lohanndoualla.com/">
+    <meta property="og:image" content="https://lohanndoualla.com/assets/ME1.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:creator" content="@your_twitter_handle">
+    <meta name="twitter:creator" content="@Lohann_Dev">
 
     <!-- JSON-LD structured data -->
     <script type="application/ld+json">
@@ -30,53 +30,16 @@
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Lohann Doualla",
-      "url": "https://your-domain.com",
-      "sameAs": ["https://github.com/yourhandle","https://linkedin.com/in/yourprofile"],
+      "url": "https://lohanndoualla.com",
+      "sameAs": ["https://github.com/KingGradi","https://linkedin.com/in/lohann-doualla"],
       "jobTitle": "Full-stack Developer",
       "description": "Full-stack developer focused on mobile and web apps, AI integrations, and thoughtful UX."
     }
     </script>
 
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
     <link rel="stylesheet" href="style.css" />
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
-    <script>
-  (function() {
-    emailjs.init("TRaPw2tLKLE-JXszH"); 
-  })();
-</script>
-
-  <script>
-    document.addEventListener('DOMContentLoaded', function () {
-      // Mobile menu toggle
-      const mobileBtn = document.getElementById('mobile-menu-btn');
-      const mobileMenu = document.getElementById('mobile-menu');
-      const menuOpen = document.getElementById('menu-open');
-      const menuClose = document.getElementById('menu-close');
-
-      if (mobileBtn) {
-        mobileBtn.addEventListener('click', () => {
-          mobileMenu.classList.toggle('hidden');
-          // swap icons
-          if (mobileMenu.classList.contains('hidden')){
-            menuOpen.style.display = 'inline';
-            menuClose.style.display = 'none';
-          } else {
-            menuOpen.style.display = 'none';
-            menuClose.style.display = 'inline';
-          }
-        });
-      }
-
-      // Close mobile menu when link clicked
-      document.querySelectorAll('#mobile-menu a').forEach(a => a.addEventListener('click', () => {
-        mobileMenu.classList.add('hidden');
-        menuOpen.style.display = 'inline';
-        menuClose.style.display = 'none';
-      }));
-    });
-  </script>
+    <script src="scripts.js" defer></script>
     
 </head>
 <body>
@@ -110,8 +73,8 @@
       </nav>
 
       <div class="hidden md:flex items-center gap-3 text-gray-300">
-        <a href="https://github.com" target="_blank" aria-label="GitHub" rel="noopener noreferrer" class="hover:text-white"><i class="fa-brands fa-github fa-lg"></i></a>
-        <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn" rel="noopener noreferrer" class="hover:text-white"><i class="fa-brands fa-linkedin-in fa-lg"></i></a>
+        <a href="https://github.com/KingGradi" target="_blank" aria-label="GitHub" rel="noopener noreferrer" class="hover:text-white"><i class="fa-brands fa-github fa-lg"></i></a>
+        <a href="https://linkedin.com/in/lohann-doualla" target="_blank" aria-label="LinkedIn" rel="noopener noreferrer" class="hover:text-white"><i class="fa-brands fa-linkedin-in fa-lg"></i></a>
       </div>
 
       <button id="mobile-menu-btn" type="button" aria-label="Toggle mobile menu" class="md:hidden p-2 rounded text-gray-300">
@@ -170,31 +133,6 @@
       </div>
     </div>
   </section>
-    <script>
-    const text = "I design and build mobile and web apps — from idea to launch — using React Native, Firebase, and AI to create products that are fast, reliable, and easy to use.";
-    const typingElement = document.getElementById("typing-text");
-    let index = 0;
-    let typingTimer = null;
-
-    function typeEffect() {
-      if (index <= text.length) {
-        typingElement.innerText = text.slice(0, index);
-        index++;
-        if (index <= text.length) {
-          typingTimer = setTimeout(typeEffect, 60);
-        } else {
-          // Finished typing — remove caret animation after a short pause
-          setTimeout(() => {
-            typingElement.classList.remove('typing');
-          }, 500);
-        }
-      }
-    }
-
-    // Ensure caret is visible at start (element already has class 'typing' in markup)
-    typingElement.classList.add('typing');
-    typeEffect();
-    </script>
   
   <!-- About Section -->
 <section id="about" class="section py-20 px-6">
@@ -248,8 +186,8 @@
         <h4 class="text-lg font-semibold">Microsoft AI Fluency</h4>
         <p class="text-sm text-gray-400 mt-2">Microsoft · Geekulcha</p>
         <div class="mt-4 flex gap-3">
-          <a href="assets/cert_microsoft_ai_fluency.pdf" target="_blank" rel="noopener noreferrer" class="btn">View</a>
-          <a href="assets/cert_microsoft_ai_fluency.pdf" download="Microsoft_AI_Fluency_Certificate.pdf" class="btn btn-primary">Download</a>
+          <a href="assets/cert_microsoft_ai_fluency.png" target="_blank" rel="noopener noreferrer" class="btn">View</a>
+          <a href="assets/cert_microsoft_ai_fluency.png" download="Microsoft_AI_Fluency_Certificate.png" class="btn btn-primary">Download</a>
         </div>
       </article>
 
@@ -472,7 +410,7 @@
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         <!-- Project Card -->
         <article class="project-card bg-surface rounded-2xl overflow-hidden shadow-md reveal-up">
-          <img src="ME1.PNG" alt="Mental Health App" class="w-full h-44 object-cover">
+          <img src="assets/ME1.png" alt="Mental Health App" class="w-full h-44 object-cover">
           <div class="p-6">
             <h4 class="text-xl font-semibold mb-2">Mental Health App</h4>
             <p class="text-sm text-gray-300 mb-4">A React Native app built with Firebase to support mental wellness, offering real-time mood tracking and supportive features for users.</p>
@@ -492,7 +430,7 @@
             <p class="text-sm text-gray-300 mb-4">A collaboration platform with real-time chat, dashboards, and AI-powered tools to help teams stay aligned and productive.</p>
             <div class="flex gap-3">
               <a href="https://collabconnect-4apv.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fa-solid fa-up-right-from-square mr-2"></i>Live Demo</a>
-              <a href="project1.html" class="btn"><i class="fa-solid fa-circle-info mr-2"></i>Details</a>
+              <a href="project3.html" class="btn"><i class="fa-solid fa-circle-info mr-2"></i>Details</a>
             </div>
           </div>
         </article>
@@ -504,7 +442,7 @@
             <h4 class="text-xl font-semibold mb-2">AI Chatbot</h4>
             <p class="text-sm text-gray-300 mb-4">A GPT-powered chatbot that remembers context, connects to your tools, and can be embedded into websites or apps quickly.</p>
             <div class="flex gap-3">
-              <a href="https://example-chatbot.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fa-solid fa-up-right-from-square mr-2"></i>Live Demo</a>
+              <a href="https://github.com/KingGradi/ai-chatbot" target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fa-solid fa-up-right-from-square mr-2"></i>View Project</a>
               <a href="project4.html" class="btn"><i class="fa-solid fa-circle-info mr-2"></i>Details</a>
             </div>
           </div>
@@ -514,28 +452,6 @@
     </div>
   </div>
 </section>
-
-<!-- Swiper JS Script -->
-<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-<script>
-  const swiper = new Swiper(".mySwiper", {
-    effect: "coverflow",
-    grabCursor: true,
-    centeredSlides: true,
-    slidesPerView: "auto",
-    loop: false,
-    mousewheel: true,
-    coverflowEffect: {
-      rotate: 30,
-      stretch: 0,
-      depth: 200,
-      modifier: 1,
-      slideShadows: true,
-    },
-  });
-</script>
-
-  
 
   <!-- Contact Section -->
   <section id="contact" class="section py-20 px-6">
@@ -549,6 +465,7 @@
     type="text"
     name="user_name"
     placeholder="Your Name"
+    aria-label="Your Name"
     required
     class="w-full p-3 bg-white border border-gray-200 rounded text-slate-900 placeholder-slate-400 focus:outline-none focus-ring-accent"
   />
@@ -556,10 +473,11 @@
     type="email"
     name="user_email"
     placeholder="Your Email"
+    aria-label="Your Email"
     required
     class="w-full p-3 bg-white border border-gray-200 rounded text-slate-900 placeholder-slate-400 focus:outline-none focus-ring-accent"
   />
-  <textarea name="message"rows="5"placeholder="Your Message"required
+  <textarea name="message" rows="5" placeholder="Your Message" aria-label="Your Message" required
     class="w-full p-3 bg-white border border-gray-200 rounded text-slate-900 placeholder-slate-400 focus:outline-none focus-ring-accent"
   ></textarea>
   <button
@@ -569,146 +487,32 @@
     Send Message
   </button>
 </form>
-<p id="form-message" class="text-green-400 mt-4 hidden">Thanks — your message was sent!</p>
+<p id="form-message" class="text-green-400 mt-4 hidden" aria-live="polite" aria-atomic="true">Thanks — your message was sent!</p>
       <div class="glass rounded-xl p-6">
         <h4 class="text-xl font-semibold mb-3">Let's connect</h4>
         <p class="text-gray-400 mb-4">Prefer a direct message? You can reach me on the platforms below or send an email and I’ll reply within 48 hours.</p>
         <div class="flex gap-3 mb-4">
-          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="btn"><i class="fa-brands fa-linkedin-in mr-2"></i>LinkedIn</a>
-          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn"><i class="fa-brands fa-github mr-2"></i>GitHub</a>
+          <a href="https://linkedin.com/in/lohann-doualla" target="_blank" rel="noopener noreferrer" class="btn"><i class="fa-brands fa-linkedin-in mr-2"></i>LinkedIn</a>
+          <a href="https://github.com/KingGradi" target="_blank" rel="noopener noreferrer" class="btn"><i class="fa-brands fa-github mr-2"></i>GitHub</a>
         </div>
-        <a href="Lodoualla@gmail.com" class="text-sm text-gray-300">Lodoualla@gmail.com</a>
+        <a href="mailto:Lodoualla@gmail.com" class="text-sm text-gray-300">Lodoualla@gmail.com</a>
       </div>
 
     </div>
     </div>
   </div>
 </section>
-<script>
-  const form = document.getElementById("contact-form");
-  const message = document.getElementById("form-message");
-
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-
-    emailjs.sendForm("service_gg7l28a", "template_dh2f02d", this)
-      .then(() => {
-        message.classList.remove("hidden");
-        form.reset();
-      }, (error) => {
-        alert("Failed to send message. Please try again later.");
-        console.error("EmailJS Error:", error);
-      });
-  });
-</script>
-
-  
-  <script>
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          // Stagger reveal for child elements with motion classes
-          const revealItems = entry.target.querySelectorAll('.reveal-up, .fade-in');
-          revealItems.forEach((el, i) => setTimeout(() => el.classList.add('visible'), i * 80));
-        }
-      });
-    }, {
-      threshold: 0.1
-    });
-
-    document.querySelectorAll('.section').forEach(section => {
-      observer.observe(section);
-    });
-    
-    // (Removed skill animation observer since skill bars were replaced with tech pills)
-    </script>
-
-    </main>
 
     <footer class="bg-transparent text-gray-600 text-center py-6 text-sm">
       <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
         <div>© 2025 Lohann Doualla Ekwe. All rights reserved.</div>
         <div class="flex gap-4 items-center justify-center">
-          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="text-gray-600 hover:text-black"><i class="fa-brands fa-github mr-2"></i>GitHub</a>
-          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="text-gray-600 hover:text-black"><i class="fa-brands fa-linkedin-in mr-2"></i>LinkedIn</a>
-          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="text-gray-600 hover:text-black"><i class="fa-brands fa-instagram mr-2"></i>Instagram</a>
+          <a href="https://github.com/KingGradi" target="_blank" rel="noopener noreferrer" class="text-gray-600 hover:text-black" aria-label="GitHub"><i class="fa-brands fa-github mr-2"></i>GitHub</a>
+          <a href="https://linkedin.com/in/lohann-doualla" target="_blank" rel="noopener noreferrer" class="text-gray-600 hover:text-black" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in mr-2"></i>LinkedIn</a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="text-gray-600 hover:text-black" aria-label="Instagram"><i class="fa-brands fa-instagram mr-2"></i>Instagram</a>
         </div>
       </div>
     </footer>
     <div id="page-overlay" aria-hidden="true"></div>
-    <script>
-      // Page transition handler for internal anchor links
-      (function(){
-        const overlay = document.getElementById('page-overlay');
-        const splash = document.getElementById('splash');
-
-        function showOverlay() {
-          overlay.classList.add('active');
-        }
-        function hideOverlay() {
-          overlay.classList.remove('active');
-        }
-
-        // Handle internal anchors: fade overlay, then navigate/scroll
-        document.querySelectorAll('a[href^="#"]').forEach(a => {
-          a.addEventListener('click', function(e){
-            const href = a.getAttribute('href');
-            if (!href || href === '#') return; // leave alone
-            e.preventDefault();
-            const target = document.querySelector(href);
-            showOverlay();
-            setTimeout(() => {
-              if (target) {
-                target.scrollIntoView({behavior:'smooth'});
-                // hide overlay after a short delay so the reveal looks smooth
-                setTimeout(hideOverlay, 700);
-              } else {
-                // fallback navigate
-                window.location.hash = href;
-                hideOverlay();
-              }
-            }, 160);
-          });
-        });
-
-        // Simple hero image subtle parallax on mouse move
-        const heroImg = document.querySelector('.hero-image');
-        if (heroImg) {
-          const parent = heroImg.parentElement;
-          parent.addEventListener('mousemove', e => {
-            const rect = parent.getBoundingClientRect();
-            const x = (e.clientX - rect.left) / rect.width - 0.5;
-            const y = (e.clientY - rect.top) / rect.height - 0.5;
-            heroImg.style.transform = `translate(${x * 6}px, ${y * 6}px) scale(1.02)`;
-          });
-          parent.addEventListener('mouseleave', ()=> heroImg.style.transform = 'none');
-        }
-
-        // Splash hide logic: prefer reduced-motion; hide after load + short delay
-        function hideSplash() {
-          if (!splash) return;
-          if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-            splash.classList.add('splash-hidden');
-            setTimeout(() => splash.remove(), 80);
-            return;
-          }
-          // Add hidden class to trigger fade then remove
-          splash.classList.add('splash-hidden');
-          splash.addEventListener('transitionend', () => {
-            try { splash.remove(); } catch (e) {}
-          }, { once: true });
-        }
-
-        // Hide splash on window load (images/fonts ready). Fallback timeout 1.2s.
-        if (document.readyState === 'complete') {
-          setTimeout(hideSplash, 240);
-        } else {
-          window.addEventListener('load', () => setTimeout(hideSplash, 240));
-          // In case load never fires quickly, ensure removal
-          setTimeout(hideSplash, 1200);
-        }
-      })();
-    </script>
   </body>
   </html>

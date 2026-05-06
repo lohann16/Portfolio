@@ -4,24 +4,51 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>CollabConnect | Lohann Doualla Ekwe</title>
+  <meta name="description" content="CollabConnect — A collaboration platform with real-time chat, dashboards, and AI-powered tools to help teams stay aligned and productive.">
+  <meta property="og:title" content="CollabConnect | Lohann Doualla — Full-stack Developer">
+  <meta property="og:description" content="A collaboration platform with real-time chat, dashboards, and AI-powered tools for team productivity.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lohanndoualla.com/project3.html">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
   <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body class="bg-white text-gray-900">
-  <div class="max-w-3xl mx-auto px-6 py-12">
+  <header class="py-4 border-b glass-header">
+    <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full logo-badge flex items-center justify-center font-bold text-black">LD</div>
+        <div class="hidden md:block">
+          <div class="text-sm font-semibold">Lohann Doualla</div>
+          <div class="text-xs text-gray-400">Full-stack Developer</div>
+        </div>
+      </a>
+      <nav class="hidden md:flex gap-4 items-center">
+        <a href="index.html#work" class="hover-accent">Back to Portfolio</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-6 py-12">
     <h1 class="text-3xl font-bold mb-4">CollabConnect – Project Management & Collaboration App</h1>
 
     <p class="text-lg mb-6">
-      <strong>CollabConnect</strong> is a project management and file-sharing app developed by the Eclectic Dreamers team to streamline communication, enhance teamwork, and ensure project success. 
-      It brings all essential project tools—task tracking, messaging, file sharing, real-time dashboards—into one seamless platform.
-      Built with Firebase, Node.js, and Flutter, the app supports secure user authentication, real-time notifications, AI-powered recommendations, and collaborative workspaces.
-      Its standout feature is the integration of AI to optimize resource allocation, predict bottlenecks, and improve decision-making.
+      <strong>CollabConnect</strong> brings task tracking, messaging, and dashboards together so teams can work more smoothly. Built with Flutter, Firebase, Node.js, and Oracle Cloud, it includes secure authentication, real-time updates, and AI-driven recommendations to help teams make better decisions.
     </p>
 
-    <img src="https://via.placeholder.com/800x400" alt="CollabConnect App Preview" class="mb-6 rounded shadow-lg">
+    <img src="https://via.placeholder.com/800x400?text=CollabConnect" alt="CollabConnect App Preview" class="mb-6 rounded shadow-lg">
 
     <p class="text-lg mb-6">
-      This solution addresses the communication breakdowns and planning inefficiencies that lead to the failure of 67% of projects. CollabConnect ensures that clients, managers, and teams stay aligned and updated.
-      It offers scalable cloud infrastructure, role-based access control, and a freemium business model with upgradeable tiers for advanced needs.
+      This solution addresses the communication breakdowns and planning inefficiencies that lead to the failure of 67% of projects. CollabConnect ensures that clients, managers, and teams stay aligned and updated through:
+      <ul class="list-disc list-inside mt-2 ml-2">
+        <li>Real-time collaborative chat and messaging</li>
+        <li>Unified project dashboard with task tracking</li>
+        <li>AI-powered recommendations for task prioritization</li>
+        <li>File sharing and document collaboration</li>
+        <li>Role-based access control and permissions</li>
+        <li>Scalable cloud infrastructure with role-based tiers</li>
+      </ul>
     </p>
 
     <p class="text-lg mb-6">
@@ -29,24 +56,19 @@
       <strong>Key Features:</strong> AI recommendations, real-time chat, dashboards, task tracking, file sharing, project pages, contributor roles, admin panel, data encryption.
     </p>
 
-    <!-- CTA Buttons -->
-    <div class="text-lg mb-8 space-y-4">
-      <div>
-        <strong>Live App:</strong><br>
-<a href="https://collabconnect-4apv.onrender.com" target="_blank" rel="noopener noreferrer" class="inline-block mt-2 px-5 py-2 btn-primary font-semibold rounded">
-          🔗 View Live Project
-        </a>
-      </div>
-      <div>
-        <strong>Source Code:</strong><br>
-<a href="https://github.com/KingGradi/CollabConnect.git" target="_blank" rel="noopener noreferrer" class="inline-block mt-2 px-5 py-2 btn font-semibold rounded">
-          💻 View Source Code
-        </a>
-      </div>
-    </div>
+    <p class="text-lg mb-6">
+      <strong>Live App:</strong>
+      <a href="https://collabconnect-4apv.onrender.com" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">collabconnect-4apv.onrender.com</a><br>
+      <strong>Source Code:</strong>
+      <a href="https://github.com/KingGradi/CollabConnect.git" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline">GitHub Repository</a>
+    </p>
 
-    <!-- Back Link -->
     <a href="index.html#work" class="text-blue-600 hover:underline">← Back to Portfolio</a>
-  </div>
-</body>
-</html>
+  </main>
+
+  <footer class="border-t py-8 mt-12">
+    <div class="max-w-7xl mx-auto px-6 text-center text-sm text-gray-500">
+      © 2025 Lohann Doualla
+    </div>
+  </footer>
+  <script src="scripts.js" defer></script>
